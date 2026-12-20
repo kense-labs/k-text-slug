@@ -1,4 +1,4 @@
-namespace core;
+namespace text_slug_core;
 import std;
 
 fn is_allowed_sep(sep: u8) -> bool {
