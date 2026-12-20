@@ -1,6 +1,6 @@
 # k-text-slug
 
-K0040 · 网址短名生成 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0040 · 网址短名生成 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 网址短名生成器，将 ASCII 字母转小写、折叠连续分隔符、剔除首尾分隔符并按最大长度安全截断。
 
@@ -11,7 +11,7 @@ K0040 · 网址短名生成 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import text_slug;`：
 
 ```sh
-k add kense-labs/k-text-slug --version "^0.1.0"
+k add kense-labs/k-text-slug --version "^0.1.1"
 k lock
 k audit
 ```
