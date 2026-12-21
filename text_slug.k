@@ -7,13 +7,13 @@ struct SlugOptions {
     max_len: i64 = 64,
 }
 
-fn slug_diagnostic(rc: i64) -> const u8[:] {
+inline fn slug_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid separator"; }
     return "max_len out of range 1..128";
 }
 
-fn make_slug(input: const u8[:], sep: u8, max_len: i64, out: u8[>..]&) -> i64 {
+inline fn make_slug(input: const u8[:], sep: u8, max_len: i64, out: u8[>..]&) -> i64 {
     if !text_slug_core::is_allowed_sep(sep) {
         return 1;
     }
@@ -38,6 +38,6 @@ fn make_slug(input: const u8[:], sep: u8, max_len: i64, out: u8[>..]&) -> i64 {
     return 0;
 }
 
-fn is_clean_slug(s: const u8[:], sep: u8) -> bool {
+inline fn is_clean_slug(s: const u8[:], sep: u8) -> bool {
     return text_slug_core::is_allowed_sep(sep) && text_slug_core::valid_slug_bytes(s, sep);
 }
